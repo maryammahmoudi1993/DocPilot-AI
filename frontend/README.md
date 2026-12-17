@@ -1,6 +1,6 @@
 # DocPilot AI — Frontend
 
-React + TypeScript + Vite frontend application. See the repository root `CLAUDE.md` (local-only) for broader project context.
+React + TypeScript + Vite frontend application.
 
 ## Requirements
 

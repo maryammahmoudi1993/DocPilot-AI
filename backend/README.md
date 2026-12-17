@@ -1,8 +1,7 @@
 # DocPilot AI — Backend
 
 Django + Django REST Framework modular monolith. No microservices. See the
-repository root `CLAUDE.md` (local-only) and `docs/` (local-only, gitignored)
-for broader project context.
+`docs/` folder for broader project context.
 
 ## Requirements
 
